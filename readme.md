@@ -1,5 +1,7 @@
 ## **Привет!** Меня зовут - Ксения Косырева.
 
+![это я](https://ya.ru/images/search?from=tabbar&img_url=https%3A%2F%2Fsun1-17.userapi.com%2Fs%2Fv1%2Fig2%2Ft2ZbUOH5yWU95f6HwoNt0FLcygvMk6wPEJGzJ7Mwg7yU0ejtyNuhafCLy8TkcyvgaaAq4vWPddiycV9oXyX4tuVG.jpg%3Fquality%3D95%26crop%3D254%2C114%2C2046%2C2046%26as%3D32x32%2C48x48%2C72x72%2C108x108%2C160x160%2C240x240%2C360x360%2C480x480%2C540x540%2C640x640%2C720x720%2C1080x1080%2C1280x1280%2C1440x1440%26ava%3D1%26cs%3D200x200&lr=2&pos=1&rpt=simage&text=ксения%20косырева%20вк))
+
 # Я - **Начинающий тестировщик** (QA)
 
 Студент курса Нетологии по тестированию, учусь писать автотесты на Java.
